@@ -1,0 +1,9 @@
+# pip packages needed
+os
+typing
+collections (for Dict) 
+re (for regular expressions, optional for file path validation) 
+
+# No external dependencies if:
+# os and typing are built-in Python modules
+# re is not required in this example, but can be added as an optional dependency
